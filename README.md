@@ -8,3 +8,5 @@ This Data Analytics project report evaluates the key academic, behavioral, and s
 **Key Features:** StudentID, Age, Gender, Ethnicity, ParentalEducation, StudyTimeWeekly, Absences, Tutoring, ParentalSupport, Extracurricular, Sports, Music, Volunteering, GPA
 
 **Source:** https://www.kaggle.com/datasets/alisaamiella/students-performance-dataset?select=train.csv
+## Data Cleaning & Preparation (Excel)
+**Categorical Encoding:** Converted binary numeric indicators (0 / 1) into clear labels (Female / Male for Gender; No / Yes for activity and support columns) for easier filtering and visualization.
