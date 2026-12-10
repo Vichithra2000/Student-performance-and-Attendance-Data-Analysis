@@ -17,3 +17,8 @@ This Data Analytics project report evaluates the key academic, behavioral, and s
   * **Attendance Level:** Low Absence (0–5), Moderate Absence (6–15), High Absence (16+)
     
 **Identifier Formatting:** Set StudentID to Text so IDs are treated as identifiers rather than summed numerically.
+
+## 4. Tools Used
+* Microsoft Excel (Data Cleaning, Formulas, Paste Values, Sorting)
+* Power BI (Data Modeling, Visualizations, Interactive Filtering)
+
