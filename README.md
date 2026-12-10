@@ -13,3 +13,4 @@ This Data Analytics project report evaluates the key academic, behavioral, and s
 **Calculated Columns:**
   * **GPA Category:** High (>= 3.5), Average (2.5 – < 3.5), Needs Improvement (< 2.5)
   * **Attendance Level:** Low Absence (0–5), Moderate Absence (6–15), High Absence (16+)
+**Identifier Formatting:** Set StudentID to Text so IDs are treated as identifiers rather than summed numerically.
