@@ -23,4 +23,5 @@ This Data Analytics project report evaluates the key academic, behavioral, and s
 * Power BI (Data Modeling, Visualizations, Interactive Filtering)
 
 ## Dashboard Images 
-![Images/Dashboard_pic.png]
+
+Images/Dashboard_pic.png
