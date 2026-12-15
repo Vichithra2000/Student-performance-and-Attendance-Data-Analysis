@@ -32,6 +32,36 @@ This Data Analytics project report evaluates the key academic, behavioral, and s
 ### Data Preparation & DAX Logic
 - **Categorical Binning (`SWITCH`):** Created custom DAX calculated columns for **Absence Group** and **Study Time Group** to group continuous values into readable intervals.
 - **Spatial Note:** Geographic location columns are not present in this dataset, so map visuals were not used.
+### Custom DAX Calculated Columns
+
+To group continuous numeric variables into meaningful intervals for visualization, the following calculated columns were created using the `SWITCH` function:
+
+#### 1. Absence Group
+Categorizes student absence counts into 5 distinct attendance intervals:
+```dax
+Absence Group = 
+SWITCH(
+    TRUE(),
+    'train'[Absences] <= 5, "0-5 Days",
+    'train'[Absences] <= 10, "6-10 Days",
+    'train'[Absences] <= 15, "11-15 Days",
+    'train'[Absences] <= 20, "16-20 Days",
+    "21+ Days"
+)
+```
+
+#### 2. Study Time Group
+Segments weekly study hours into 4 progressive time brackets:
+```dax
+Study Time Group = 
+SWITCH(
+    TRUE(),
+    'train'[StudyTimeWeekly] <= 5, "0-5 Hrs",
+    'train'[StudyTimeWeekly] <= 10, "5-10 Hrs",
+    'train'[StudyTimeWeekly] <= 15, "10-15 Hrs",
+    "15+ Hrs"
+)
+```
 
 ### Visuals Included
 1. **Average GPA by Absence Group** (Column/Bar Chart)
