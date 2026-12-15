@@ -24,4 +24,4 @@ This Data Analytics project report evaluates the key academic, behavioral, and s
 
 ## Dashboard Images 
 
-![Images/Dashboard_pic.png]
+![dashboard](Images/Dashboard_pic.png)
