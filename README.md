@@ -22,3 +22,5 @@ This Data Analytics project report evaluates the key academic, behavioral, and s
 * Microsoft Excel (Data Cleaning, Formulas, Paste Values, Sorting)
 * Power BI (Data Modeling, Visualizations, Interactive Filtering)
 
+## Dashboard Images 
+![Images/Dashboard_pic.png]
